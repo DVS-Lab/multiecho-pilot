@@ -1,0 +1,91 @@
+{
+  "NN": 1,
+  "active_model": "zstat17",
+  "afni_version": "24.3.10",
+  "cluster_alpha": 0.0071428571428571435,
+  "contrast_vectors_checked": 456,
+  "coverage": {
+    "definition": "intersection_of_228_L1_PPI_masks",
+    "old_target": 140,
+    "old_target_inside": 122,
+    "voxels": 73921
+  },
+  "family_size_per_model": 7,
+  "formula": "HC+MB+ME+HC:MB+HC:ME+MB:ME+HC:MB:ME+(1|Subj)",
+  "iterations": 10000,
+  "jobs": 8,
+  "missing_modules": [],
+  "missing_tools": [],
+  "models": {
+    "zstat17": {
+      "blank_fit_voxels": 222,
+      "fit_log_flags": [],
+      "residual_volumes": 228,
+      "reused": false
+    }
+  },
+  "reason": "empty_in_mask_fits",
+  "runtime_checks": {
+    "current_R": {
+      "diagnostics": [
+        "shared_library"
+      ],
+      "initial": {
+        "Matrix": "1.7.5",
+        "R": "4.6.0",
+        "car": "3.1.3",
+        "lme4": "unavailable",
+        "lmerTest": "unavailable",
+        "phia": "0.3.1",
+        "snow": "0.4.4"
+      },
+      "package_error_mentions": [],
+      "reason": "R_dependencies_unavailable",
+      "stage": "R_checks"
+    },
+    "previous_fit": {
+      "diagnostics": [
+        "shared_library",
+        "namespace"
+      ],
+      "package_error_mentions": []
+    },
+    "private_conda": {
+      "initial": {
+        "Matrix": "1.7.5",
+        "R": "4.5.3",
+        "car": "3.1.5",
+        "lme4": "2.0.6",
+        "lmerTest": "3.2.1",
+        "phia": "unavailable",
+        "snow": "0.4.4"
+      },
+      "stage": "passed",
+      "versions": {
+        "Matrix": "1.7.5",
+        "R": "4.5.3",
+        "car": "3.1.5",
+        "lme4": "2.0.6",
+        "lmerTest": "3.2.1",
+        "phia": "0.3.2",
+        "snow": "0.4.4"
+      }
+    }
+  },
+  "sample": {
+    "both_archived_tables_matched": true,
+    "by_coil": {
+      "20ch": 16,
+      "64ch": 22
+    },
+    "participants": 38,
+    "rows_per_model": 228,
+    "runs_per_person": 6
+  },
+  "schema": "ppi38_v1",
+  "simulation_seed": 123456789,
+  "stage": "check_fit",
+  "status": "blocked",
+  "tail": "upper_chisq_2df",
+  "voxel_p": 0.05
+}
