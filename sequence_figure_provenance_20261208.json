@@ -1,0 +1,440 @@
+{
+  "afni": [
+    {
+      "area": "code",
+      "bisided": false,
+      "seed_named": false,
+      "simulation": {
+        "ceiling_equals_78": null,
+        "mask_voxels": 87570,
+        "matches_z17_script_acf": false,
+        "p05_alpha00714_extent": null
+      }
+    },
+    {
+      "area": "code",
+      "bisided": true,
+      "seed_named": false,
+      "simulation": {
+        "ceiling_equals_78": null,
+        "mask_voxels": 87570,
+        "matches_z17_script_acf": false,
+        "p05_alpha00714_extent": null
+      }
+    },
+    {
+      "area": "code",
+      "effect": "interaction13",
+      "table": {
+        "complete_six": 40,
+        "input_rows": 240,
+        "participants": 40
+      }
+    },
+    {
+      "area": "code",
+      "effect": "seed17",
+      "table": {
+        "complete_six": 40,
+        "input_rows": 240,
+        "participants": 40
+      }
+    },
+    {
+      "acf_file": true,
+      "area": "code",
+      "effect": "seed17",
+      "residual_named": false
+    },
+    {
+      "acf_file": true,
+      "area": "code",
+      "effect": "seed17",
+      "residual_named": false
+    },
+    {
+      "acf_file": true,
+      "area": "code",
+      "effect": "seed17",
+      "residual_named": false
+    },
+    {
+      "acf_file": true,
+      "area": "code",
+      "effect": "seed17",
+      "residual_named": false
+    },
+    {
+      "area": "afni",
+      "bisided": false,
+      "seed_named": false,
+      "simulation": {
+        "ceiling_equals_78": null,
+        "mask_voxels": 87570,
+        "matches_z17_script_acf": false,
+        "p05_alpha00714_extent": null
+      }
+    },
+    {
+      "area": "afni",
+      "bisided": true,
+      "seed_named": false,
+      "simulation": {
+        "ceiling_equals_78": null,
+        "mask_voxels": 87570,
+        "matches_z17_script_acf": false,
+        "p05_alpha00714_extent": null
+      }
+    },
+    {
+      "area": "afni",
+      "bisided": false,
+      "seed_named": false,
+      "simulation": {
+        "ceiling_equals_78": false,
+        "mask_voxels": 87570,
+        "matches_z17_script_acf": false,
+        "p05_alpha00714_extent": 158.8
+      }
+    },
+    {
+      "area": "afni",
+      "bisided": true,
+      "seed_named": false,
+      "simulation": {
+        "ceiling_equals_78": false,
+        "mask_voxels": 87570,
+        "matches_z17_script_acf": false,
+        "p05_alpha00714_extent": 158.8
+      }
+    },
+    {
+      "area": "afni",
+      "bisided": false,
+      "seed_named": false,
+      "simulation": {
+        "ceiling_equals_78": false,
+        "mask_voxels": 87570,
+        "matches_z17_script_acf": false,
+        "p05_alpha00714_extent": 190.8
+      }
+    },
+    {
+      "area": "afni",
+      "bisided": true,
+      "seed_named": false,
+      "simulation": {
+        "ceiling_equals_78": false,
+        "mask_voxels": 87570,
+        "matches_z17_script_acf": false,
+        "p05_alpha00714_extent": 190.8
+      }
+    },
+    {
+      "area": "afni",
+      "bisided": false,
+      "seed_named": false,
+      "simulation": {
+        "ceiling_equals_78": false,
+        "mask_voxels": 87570,
+        "matches_z17_script_acf": false,
+        "p05_alpha00714_extent": 87.3
+      }
+    },
+    {
+      "area": "afni",
+      "bisided": true,
+      "seed_named": false,
+      "simulation": {
+        "ceiling_equals_78": false,
+        "mask_voxels": 87570,
+        "matches_z17_script_acf": false,
+        "p05_alpha00714_extent": 87.3
+      }
+    },
+    {
+      "area": "afni",
+      "bisided": false,
+      "seed_named": false,
+      "simulation": {
+        "ceiling_equals_78": false,
+        "mask_voxels": 87570,
+        "matches_z17_script_acf": false,
+        "p05_alpha00714_extent": 45.6
+      }
+    },
+    {
+      "area": "afni",
+      "bisided": true,
+      "seed_named": false,
+      "simulation": {
+        "ceiling_equals_78": false,
+        "mask_voxels": 87570,
+        "matches_z17_script_acf": false,
+        "p05_alpha00714_extent": 45.4
+      }
+    },
+    {
+      "area": "afni",
+      "bisided": false,
+      "seed_named": false,
+      "simulation": {
+        "ceiling_equals_78": false,
+        "mask_voxels": 87570,
+        "matches_z17_script_acf": false,
+        "p05_alpha00714_extent": 39.8
+      }
+    },
+    {
+      "area": "afni",
+      "bisided": true,
+      "seed_named": false,
+      "simulation": {
+        "ceiling_equals_78": false,
+        "mask_voxels": 87570,
+        "matches_z17_script_acf": false,
+        "p05_alpha00714_extent": 39.7
+      }
+    },
+    {
+      "area": "afni",
+      "bisided": false,
+      "seed_named": true,
+      "simulation": {
+        "ceiling_equals_78": true,
+        "mask_voxels": 87570,
+        "matches_z17_script_acf": true,
+        "p05_alpha00714_extent": 77.5
+      }
+    },
+    {
+      "area": "afni",
+      "bisided": true,
+      "seed_named": true,
+      "simulation": {
+        "ceiling_equals_78": true,
+        "mask_voxels": 87570,
+        "matches_z17_script_acf": true,
+        "p05_alpha00714_extent": 77.5
+      }
+    },
+    {
+      "area": "afni",
+      "bisided": false,
+      "seed_named": false,
+      "simulation": {
+        "ceiling_equals_78": null,
+        "mask_voxels": 87570,
+        "matches_z17_script_acf": false,
+        "p05_alpha00714_extent": null
+      }
+    },
+    {
+      "area": "afni",
+      "bisided": true,
+      "seed_named": false,
+      "simulation": {
+        "ceiling_equals_78": null,
+        "mask_voxels": 87570,
+        "matches_z17_script_acf": false,
+        "p05_alpha00714_extent": null
+      }
+    },
+    {
+      "area": "afni",
+      "bisided": false,
+      "seed_named": false,
+      "simulation": {
+        "ceiling_equals_78": false,
+        "mask_voxels": 87570,
+        "matches_z17_script_acf": false,
+        "p05_alpha00714_extent": 5015.6
+      }
+    },
+    {
+      "area": "afni",
+      "bisided": true,
+      "seed_named": false,
+      "simulation": {
+        "ceiling_equals_78": false,
+        "mask_voxels": 87570,
+        "matches_z17_script_acf": false,
+        "p05_alpha00714_extent": 5015.6
+      }
+    },
+    {
+      "area": "afni",
+      "effect": "interaction13",
+      "fit": {
+        "history_found": true,
+        "mask_option": false,
+        "names_corrected_table": true,
+        "residuals_requested": false,
+        "table_reference": true
+      }
+    },
+    {
+      "area": "afni",
+      "effect": "seed17",
+      "fit": {
+        "history_found": true,
+        "mask_option": false,
+        "names_corrected_table": true,
+        "residuals_requested": false,
+        "table_reference": true
+      }
+    },
+    {
+      "area": "afni",
+      "effect": "seed17",
+      "search": {
+        "NN": 1,
+        "bisided_p05": true,
+        "brick": 5,
+        "extent": 78,
+        "history_found": true,
+        "mask_from_header": false,
+        "mask_option": false
+      }
+    },
+    {
+      "acf_file": true,
+      "area": "afni",
+      "effect": "interaction13",
+      "residual_named": false
+    },
+    {
+      "acf_file": true,
+      "area": "afni",
+      "effect": "seed17",
+      "residual_named": false
+    },
+    {
+      "acf_file": true,
+      "area": "afni",
+      "effect": "interaction13",
+      "residual_named": false
+    },
+    {
+      "acf_file": true,
+      "area": "afni",
+      "effect": "seed17",
+      "residual_named": false
+    },
+    {
+      "acf_file": true,
+      "area": "afni",
+      "effect": "interaction13",
+      "residual_named": false
+    },
+    {
+      "acf_file": true,
+      "area": "afni",
+      "effect": "seed17",
+      "residual_named": false
+    },
+    {
+      "acf_file": true,
+      "area": "afni",
+      "effect": "interaction13",
+      "residual_named": false
+    },
+    {
+      "acf_file": true,
+      "area": "afni",
+      "effect": "seed17",
+      "residual_named": false
+    }
+  ],
+  "command_candidates": [],
+  "corrected_maps": [],
+  "other_corrected_files_in_candidate_directories": {},
+  "skipped": {},
+  "tedana_files": [
+    {
+      "acquisition": "mb1me4",
+      "area": "code",
+      "kind": "stack_or_cluster",
+      "shape": [
+        57,
+        70,
+        54,
+        43
+      ]
+    },
+    {
+      "acquisition": "mb6me4",
+      "area": "code",
+      "kind": "stack_or_cluster",
+      "shape": [
+        57,
+        70,
+        54,
+        43
+      ]
+    },
+    {
+      "acquisition": "mb1me4",
+      "area": "design_matrices",
+      "fd_coil_interaction": true,
+      "kind": "design_table",
+      "rows": 28,
+      "signal_column": false
+    },
+    {
+      "acquisition": "mb6me4",
+      "area": "design_matrices",
+      "fd_coil_interaction": true,
+      "kind": "design_table",
+      "rows": 28,
+      "signal_column": false
+    },
+    {
+      "acquisition": "mb6me4_vs_mb1me4",
+      "area": "design_matrices",
+      "fd_coil_interaction": true,
+      "kind": "design_table",
+      "rows": 28,
+      "signal_column": false
+    },
+    {
+      "acquisition": "mb1me4",
+      "area": "design_matrices",
+      "fd_coil_interaction": true,
+      "kind": "design_table",
+      "rows": 43,
+      "signal_column": true
+    },
+    {
+      "acquisition": "mb6me4",
+      "area": "design_matrices",
+      "fd_coil_interaction": true,
+      "kind": "design_table",
+      "rows": 43,
+      "signal_column": true
+    },
+    {
+      "acquisition": "mb1me4",
+      "area": "archive",
+      "kind": "stack_or_cluster",
+      "shape": [
+        57,
+        70,
+        54,
+        43
+      ]
+    },
+    {
+      "acquisition": "mb6me4",
+      "area": "archive",
+      "kind": "stack_or_cluster",
+      "shape": [
+        57,
+        70,
+        54,
+        43
+      ]
+    }
+  ],
+  "zip_member_counts": {}
+}
