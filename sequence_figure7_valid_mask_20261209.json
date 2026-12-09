@@ -1,0 +1,84 @@
+{
+  "NN": 1,
+  "cluster_alpha": 0.0071428571428571435,
+  "cluster_overlaps_original": false,
+  "contrast": 17,
+  "contrast_vectors_checked": 456,
+  "coverage": {
+    "definition": "intersection_of_228_L1_PPI_masks",
+    "old_target": 140,
+    "old_target_inside": 122,
+    "voxels": 73921
+  },
+  "diagnosis": {
+    "all_inputs_zero": {
+      "among_flagged": 222,
+      "in_intersection": 222
+    },
+    "any_zero_z": {
+      "among_flagged": 222,
+      "in_intersection": 12708
+    },
+    "both_blank": 222,
+    "constant_nonzero": {
+      "among_flagged": 0,
+      "in_intersection": 0
+    },
+    "excluded": 12708,
+    "flagged": 222,
+    "flagged_inside_old_target": 0,
+    "invalid_cope_z_or_variance": {
+      "among_flagged": 222,
+      "in_intersection": 12708
+    },
+    "invalid_varcope": {
+      "among_flagged": 222,
+      "in_intersection": 12708
+    },
+    "no_residual_variation": {
+      "among_flagged": 0,
+      "in_intersection": 0
+    },
+    "old_target_valid": 92,
+    "residuals_only_blank": 0,
+    "statistics_only_blank": 0,
+    "structural_exclusions": 12708,
+    "valid_voxels": 61213,
+    "variable_flagged": 0
+  },
+  "effect": "MB:ME",
+  "effective_fwhm_mm": 5.17409,
+  "family_size_per_model": 7,
+  "formula": "HC+MB+ME+HC:MB+HC:ME+MB:ME+HC:MB:ME+(1|Subj)",
+  "iterations": 10000,
+  "largest_touching_extent": 80,
+  "minimum_voxels": 167,
+  "missing_modules": [],
+  "missing_tools": [],
+  "overlapping_clusters": [],
+  "residual_acf": [
+    0.923502,
+    2.12281,
+    19.5523
+  ],
+  "residual_volumes": 228,
+  "reused_seed_fit": true,
+  "sample": {
+    "both_archived_tables_matched": true,
+    "by_coil": {
+      "20ch": 16,
+      "64ch": 22
+    },
+    "participants": 38,
+    "rows_per_model": 228,
+    "runs_per_person": 6
+  },
+  "schema": "figure7_seed_v1",
+  "simulation_seed": 123456789,
+  "source_brick": 5,
+  "stage": "finished",
+  "status": "complete",
+  "tail": "upper_chisq_2df",
+  "target_voxels_above_voxel_threshold": 86,
+  "voxel_p": 0.05
+}
