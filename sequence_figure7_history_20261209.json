@@ -1,0 +1,197 @@
+{
+  "NN": 1,
+  "candidate": {
+    "binary": true,
+    "same_count_as_table": true,
+    "target_inside": 140,
+    "voxels": 87570
+  },
+  "candidate_fixed_acf": {
+    "bisided": 80,
+    "upper_tail": 203,
+    "voxels": 87570
+  },
+  "cluster_alpha": 0.0071428571428571435,
+  "contrast_vectors_checked": 456,
+  "coverage": {
+    "definition": "intersection_of_228_L1_PPI_masks",
+    "old_target": 140,
+    "old_target_inside": 122,
+    "voxels": 73921
+  },
+  "diagnosis": {
+    "blank_in_target": 0,
+    "excluded": 222,
+    "old_target_valid": 122,
+    "valid_voxels": 73699
+  },
+  "family_size_per_model": 7,
+  "final38_on_saved38_domain": {
+    "largest_extent": 150,
+    "largest_overlap_voxels": [
+      114
+    ],
+    "mask_voxels": 73699,
+    "original_target_voxels": 140,
+    "target_in_mask": 122,
+    "target_suprathreshold": 115
+  },
+  "formula": "HC+MB+ME+HC:MB+HC:ME+MB:ME+HC:MB:ME+(1|Subj)",
+  "full_grid_final38_available": false,
+  "historical_acf": [
+    0.892078,
+    2.12894,
+    14.2735
+  ],
+  "historical_tables": [
+    {
+      "extent": 201.3,
+      "names_brain_mask": true,
+      "tail": "1-sided"
+    },
+    {
+      "extent": 77.5,
+      "names_brain_mask": true,
+      "tail": "2-sided"
+    },
+    {
+      "extent": 77.5,
+      "names_brain_mask": true,
+      "tail": "bi-sided"
+    }
+  ],
+  "iterations": 10000,
+  "mask_provenance": {
+    "unavailable": "local_error"
+  },
+  "matched_saved_domain_voxelwise": true,
+  "missing_modules": [],
+  "missing_tools": [],
+  "model_fits_run": 0,
+  "original": {
+    "candidate_only": {
+      "largest_extent": 140,
+      "largest_overlap_voxels": [
+        140
+      ],
+      "mask_voxels": 87570,
+      "original_target_voxels": 140,
+      "target_in_mask": 140,
+      "target_suprathreshold": 140
+    },
+    "formula_in_history": true,
+    "has_explicit_fit_mask": false,
+    "named_table": true,
+    "nonzero_outside_candidate": 10954,
+    "residual_request": false,
+    "supra_outside_candidate": 293,
+    "unmasked": {
+      "largest_extent": 140,
+      "largest_overlap_voxels": [
+        140
+      ],
+      "mask_voxels": 215460,
+      "original_target_voxels": 140,
+      "target_in_mask": 140,
+      "target_suprathreshold": 140
+    }
+  },
+  "original_on_saved38_domain": {
+    "largest_extent": 115,
+    "largest_overlap_voxels": [
+      115
+    ],
+    "mask_voxels": 73699,
+    "original_target_voxels": 140,
+    "target_in_mask": 122,
+    "target_suprathreshold": 122
+  },
+  "original_search_replay": {
+    "afni_right_cutoff": 5.991465,
+    "exact_original_component": true,
+    "original_voxels_recovered": 140
+  },
+  "paired_target_at_fixed_cutoff": {
+    "archived_only": 7,
+    "both": 115,
+    "final38_only": 0
+  },
+  "residual_volumes": 228,
+  "reused_residual_correction": {
+    "acf": [
+      0.917462,
+      2.12724,
+      19.8104
+    ],
+    "mask_voxels": 73699,
+    "upper_tail": 194
+  },
+  "reused_seed_fit": true,
+  "sample": {
+    "both_archived_tables_matched": true,
+    "by_coil": {
+      "20ch": 16,
+      "64ch": 22
+    },
+    "participants": 38,
+    "rows_per_model": 228,
+    "runs_per_person": 6
+  },
+  "saved38_domain_fixed_acf": {
+    "bisided": 77,
+    "upper_tail": 195,
+    "voxels": 73699
+  },
+  "schema": "figure7_history_v1",
+  "scripted_statistic_acf": {
+    "mean_of_four": [
+      0.69067325,
+      2.1876775,
+      10.637482499999999
+    ],
+    "reused_files_for_bricks": [
+      8,
+      10,
+      12,
+      14
+    ],
+    "statistic_bricks": {
+      "brick10": [
+        0.551816,
+        2.24172,
+        9.06048
+      ],
+      "brick12": [
+        0.604183,
+        2.23515,
+        8.48335
+      ],
+      "brick14": [
+        0.892078,
+        2.12894,
+        14.2735
+      ],
+      "brick8": [
+        0.714616,
+        2.1449,
+        10.7326
+      ]
+    }
+  },
+  "simulation_seed": 123456789,
+  "stage": "finished",
+  "status": "partial",
+  "table_support": {
+    "archived_nonzero_where_current_38_all_zero": 497,
+    "archived_nonzero_where_table_all_zero": 0,
+    "of_these_nonzero_in_extra_inputs": 497,
+    "table_people": 40,
+    "table_rows": 240
+  },
+  "tail": "upper_chisq_2df",
+  "unobserved_in_final38": {
+    "candidate_voxels": 16608,
+    "original_target_voxels": 18
+  },
+  "voxel_p": 0.05
+}
