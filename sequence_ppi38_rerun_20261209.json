@@ -1,0 +1,45 @@
+{
+  "NN": 1,
+  "active_model": "zstat17",
+  "afni_version": "24.3.10",
+  "cluster_alpha": 0.0071428571428571435,
+  "contrast_vectors_checked": 456,
+  "coverage": {
+    "definition": "intersection_of_228_L1_PPI_masks",
+    "old_target": 140,
+    "old_target_inside": 122,
+    "voxels": 73921
+  },
+  "family_size_per_model": 7,
+  "formula": "HC+MB+ME+HC:MB+HC:ME+MB:ME+HC:MB:ME+(1|Subj)",
+  "iterations": 10000,
+  "jobs": 8,
+  "missing_modules": [],
+  "missing_tools": [],
+  "models": {
+    "zstat17": {
+      "fit_log_flags": [
+        "R_package",
+        "fit_failure"
+      ]
+    }
+  },
+  "reason": "command_failed",
+  "sample": {
+    "both_archived_tables_matched": true,
+    "by_coil": {
+      "20ch": 16,
+      "64ch": 22
+    },
+    "participants": 38,
+    "rows_per_model": 228,
+    "runs_per_person": 6
+  },
+  "schema": "ppi38_v1",
+  "simulation_seed": 123456789,
+  "stage": "fit",
+  "status": "blocked",
+  "tail": "upper_chisq_2df",
+  "tool_exit": 1,
+  "voxel_p": 0.05
+}
